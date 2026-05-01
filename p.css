@@ -1,0 +1,186 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background-color: #f5f5f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.card{
+    display: flex;
+    border-radius: 20px;
+    background: white;
+    overflow: hidden;
+}
+
+.leftCard{
+    width: 300px;
+    background-color: #b1b1b1;
+    padding: 20px;
+    text-align: center;
+    color: #eee;
+    border-bottom-right-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+.circle{
+    background-color: #8c8c8d;
+    border-radius: 50%;
+    width: 135px;
+    height: 135px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: 20px auto;
+}
+
+.of {
+    font-size: 14px;
+    color: #cecece;
+    margin: 0px;
+}
+
+.score{
+    font-size: 40px;
+    font-weight: bold;
+    color: white;
+    margin: 0px;
+}
+
+.status {
+    font-size: 20px;
+    font-weight: bold;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.yourScore {
+        margin-top: 25px;
+}
+
+.rightCard{
+    width: 300px;
+    padding: 20px;
+}
+
+.rightCard h2 {
+        color: #303b5a;
+        font-weight: bold;
+}
+
+.rightCard div{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 12px;
+    border-radius: 10px;
+    margin: 10px 0;
+    font-weight: bold;
+    height: 50px;
+}
+
+.reaction{
+    background-color: rgba(255, 87, 87, 0.1);
+    color: #ff5757;
+}
+
+.reaction i{
+    color: #ff5757;
+}
+
+.memory{
+    background-color: rgba(255, 176, 31, 0.1);
+    color: #ffb01f;
+}
+
+.memory i{
+    color: #ffb01f;
+}
+
+.verbal {
+    background-color: rgba(0, 189, 145, 0.1);
+    color: #00bd91;
+}
+
+.verbal i {
+    color: #00bd91;
+}
+
+.visual {
+    background-color: rgba(17, 37, 212, 0.1);
+    color: #1125d4;
+}
+
+.visual i {
+    color: #1125d4;
+}
+
+.rightCard span {
+    margin-right: 25px;
+}
+
+input {
+    border: none;
+    outline: none;
+    background: none;
+    width: 60px;
+    text-align: center;
+}
+
+.rightCard p {
+    color: #cbb1ff;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    border: none;
+    background: #4b4971;
+    color: white;
+    border-radius: 70px;
+}
+
+/*----------Responsive------------*/
+@media (max-width: 768px){
+    .card {
+        flex-direction: column;
+    }
+
+    .leftCard,
+    .rightCard{
+        width: 100%;
+    }
+
+    .leftCard{
+        border-radius: 0 0 20px 20px;
+        margin-top: 45px;
+    }
+
+    .circle {
+        margin: 20px auto;
+    }
+
+    .yourScore{
+        margin-top: 45px;
+    }
+
+    .rightCard div{
+        padding: 10px;
+    }
+
+    .rightCard span {
+    margin-right: 250px;
+    }
+
+}
+
+
+
